@@ -1,15 +1,20 @@
 import './Room.css'
 
+import roomImg from '../images/room-main.jpg'
+import deluxeImg from '../images/deluxe.jpg'
+import premiumImg from '../images/premium.jpg'
+import presidentialImg from '../images/presidential.jpg'
+
 const rooms = [
-  { name: 'Deluxe Room', guests: 2, price: '₹7,999', image: '/images/deluxe.jpg' },
-  { name: 'Premium Suite', guests: 3, price: '₹11,999', image: '/images/premium.jpg' },
-  { name: 'Presidential Suite', guests: 4, price: '₹15,999', image: '/images/presidential.jpg' },
+  { name: 'Deluxe Room', guests: 2, price: '₹7,999', image: deluxeImg },
+  { name: 'Premium Suite', guests: 3, price: '₹11,999', image: premiumImg },
+  { name: 'Presidential Suite', guests: 4, price: '₹15,999', image: presidentialImg },
 ]
 
 export default function Rooms() {
   return (
     <section className="rooms" id="rooms">
-      <div className="rooms-photo" />
+      <img className="rooms-photo" src={roomImg} alt="Bedroom with a mountain view" />
 
       <div className="rooms-content">
         <div className="rooms-intro">
