@@ -1,8 +1,13 @@
 import './Hero.css'
+import heroImg from '../images/Testimage2.png'
 
 export default function Hero() {
   return (
-    <section className="hero" id="home">
+    <section
+      className="hero"
+      id="home"
+      style={{ '--hero-bg': `url(${heroImg})` }}
+    >
       <p className="hero-tags">Luxury • Comfort • Tranquility</p>
       <h1>
         An Escape
