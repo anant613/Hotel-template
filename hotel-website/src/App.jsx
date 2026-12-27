@@ -1,6 +1,8 @@
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
 import Rooms from './components/Room'
+import Amenities from './components/Amenities'
+import Gallery from './components/Gallery'
  
 export default function App() {
   return (
@@ -9,6 +11,8 @@ export default function App() {
       <main>
         <Hero />
         <Rooms />
+        <Amenities />
+        <Gallery />
       </main>
     </>
   )
