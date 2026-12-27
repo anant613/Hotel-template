@@ -4,7 +4,9 @@ import Rooms from './components/Room'
 import Amenities from './components/Amenities'
 import Gallery from './components/Gallery'
 import Testimonials from './components/Testimonials'
- 
+import Contact from './components/Contact' 
+import Footer from './components/Footer'
+
 export default function App() {
   return (
     <>
@@ -15,6 +17,8 @@ export default function App() {
         <Amenities />
         <Gallery />
         <Testimonials />
+        <Contact />
+        <Footer />
       </main>
     </>
   )
