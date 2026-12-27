@@ -1,0 +1,24 @@
+.stories {
+  display: grid; grid-template-columns: auto 1fr auto; align-items: center;
+  gap: clamp(24px, 4vw, 56px); padding: 22px var(--pad);
+  border-bottom: 1px solid var(--line);
+  background: radial-gradient(circle at 100% 50%, rgba(203, 138, 140, 0.18), transparent 28%), var(--bg);
+}
+.stories-heading { padding-right: clamp(0px, 5vw, 70px); border-right: 1px solid var(--line); }
+.stories-heading p { font-size: 11px; letter-spacing: 0.28em; text-transform: uppercase; color: var(--blush); }
+.stories h2 { font-family: var(--display); font-weight: 400; font-size: 32px; line-height: 0.95; margin-top: 8px; }
+.stories blockquote { text-align: center; max-width: 420px; justify-self: center; }
+.stories blockquote p { font-size: 15px; }
+.stories blockquote footer { font-size: 11px; margin-top: 8px; color: var(--blush); }
+.stories-controls { display: flex; gap: 14px; }
+.stories-controls button {
+  width: 34px; height: 34px; border-radius: 50%; cursor: pointer;
+  background: none; color: var(--text); border: 1px solid var(--rose);
+  transition: background 0.25s, color 0.25s;
+}
+.stories-controls button:hover { background: var(--rose); color: var(--bg); }
+
+@media (max-width: 800px) {
+  .stories { grid-template-columns: 1fr; justify-items: center; text-align: center; }
+  .stories-heading { border-right: 0; padding-right: 0; }
+}
